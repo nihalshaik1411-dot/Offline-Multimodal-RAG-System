@@ -1,0 +1,1 @@
+# Offline-Multimodal-RAG-System
